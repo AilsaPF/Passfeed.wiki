@@ -1,1 +1,3 @@
-Welcome to the Passfeed wiki!
+**Passfeed** is a popular social networking app for college students in America, through which you can share the wonderful feed and pictures in life instantly with people nearby. With LBS function of Passfeed, you can also looking for new friends nearby, dating with him or she. Passfeed Stanford University Application is a great way for chating, making friends, sharing interests, and even dating and organizing cool party! 
+
+Download Passfeed App: http://www.passfeed.com/
