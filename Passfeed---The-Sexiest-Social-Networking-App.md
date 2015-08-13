@@ -11,13 +11,20 @@ Youth, hangover, hormones, and the air smelled of California characteristic "gra
 Passfeed is developed by a local team in Palo Alto, California.Passfeed with its wild unruly party style widely circulated in the student groups. In the beginning of online, passfeed app is pupular with students from University of California-Santa Barbara and San Diego State University, and other party schools, and Passfeed app quickly became one of the most favour social app among college students.
 
 
+
 ## Passfeed App functions
 
 **Nearby** - Find new friends neaby through real-time distance measurement. 
+
 **Discover** - Discover the latest musics, books and movies. 
-**Topic** - Express your opinion, and freely discuss hot topics. 
+
+**Topic** - Express your opinion, and freely discuss hot topics.
+ 
 **Chat** - Timely contact each other with instant message and voice message.
-**Feed **- Share your life, and show yourself to the world. 
-**Record **- Record journey with accurate Location-based services. 
+
+**Feed**- Share your life, and show yourself to the world. 
+
+**Record**- Record journey with accurate Location-based services. 
+
 ![passfeed-app-function](http://www.passfeed.com/Index/Public/images/single-iphone.png)
 
